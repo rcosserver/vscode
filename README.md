@@ -5,6 +5,7 @@
 
 <img src="images/1.png" alt="Описание картинки" width="40%"> &nbsp;&nbsp;&nbsp;&nbsp;<img src="images/2.png" alt="Описание картинки" width="20%">
 
+
 ## Автоматический пересчёт контрольной суммы при сохранении файла
 
 1. Устанавливаем расширение RunOnSave. Открываем панель расширений в VS Code (Ctrl+Shift+X), вводим название плагина RunOnSave и нажимаем Установить. Перезапускаем редактор.
@@ -63,7 +64,7 @@
 
 ### Установка плагина
 
-1. Скачайте файл `xml-db-navigator.vsix` из раздела **Extensions**.
+1. Скачайте файл `xml-db-navigator.vsix` из раздела **[Extensions](extensions/)**.
 2. В VS Code откройте панель расширений (`Ctrl + Shift + X`).
 3. Нажмите на меню `...` в правом верхнем углу панели → **Установить из VSIX...** (`Install from VSIX...`).
 4. Выберите `xml-db-navigator.vsix` и перезагрузите редактор.
@@ -84,7 +85,7 @@
 1. Скачайте файл `quote-double-click.vsix` из раздела **[Extensions](extensions/)**.
 2. В VS Code откройте панель расширений (`Ctrl + Shift + X`).
 3. Нажмите на меню `...` в правом верхнем углу панели → **Установить из VSIX...** (`Install from VSIX...`).
-4. Выберите `quote-double-click.vsix` и перезагрузите окно редактора (`Developer: Reload Window`).
+4. Выберите `quote-double-click.vsix` и перезагрузите редактор.
 
 
 
