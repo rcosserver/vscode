@@ -36,7 +36,7 @@
         "commands": [
             {
                 "match": "\\.xml$",
-                "cmd": "ваша_программа \"${file}\""
+                "cmd": "C:\\depot\\MyApp\\SignRcos.exe \"${file}\""
             }
         ]
     }
